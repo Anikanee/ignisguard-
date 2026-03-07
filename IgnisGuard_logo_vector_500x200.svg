@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200">
+
+  <!-- Shield -->
+  <path d="M70 30 
+           Q40 40 40 80 
+           Q40 140 100 170 
+           Q160 140 160 80 
+           Q160 40 130 30 
+           Z" 
+        fill="#1c1c1c"/>
+
+  <!-- Inner shield -->
+  <path d="M100 45 
+           Q70 55 70 85 
+           Q70 125 100 145 
+           Q130 125 130 85 
+           Q130 55 100 45 
+           Z" 
+        fill="white"/>
+
+  <!-- Flame -->
+  <path d="M100 60 
+           C85 80, 85 95, 100 115
+           C115 95, 115 80, 100 60 Z" 
+        fill="#f37021"/>
+
+  <path d="M100 50 
+           C80 80, 80 110, 100 135
+           C120 110, 120 80, 100 50 Z" 
+        fill="#f37021"/>
+
+  <!-- Brand Name -->
+  <text x="190" y="105" 
+        font-family="Georgia, serif" 
+        font-size="48" 
+        fill="#1c1c1c">
+        IgnisGuard
+  </text>
+
+  <!-- Tagline -->
+  <text x="190" y="140" 
+        font-family="Arial, sans-serif" 
+        font-size="18" 
+        letter-spacing="2"
+        fill="#555555">
+        WILDFIRE PREVENTION &amp; DEFENSE
+  </text>
+
+</svg>
